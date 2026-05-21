@@ -1,0 +1,4 @@
+/* Reset App-specific templates */
+.ticks, #center, #next-steps {
+  display: none !important;
+}
